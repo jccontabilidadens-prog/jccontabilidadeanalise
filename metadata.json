@@ -1,0 +1,8 @@
+{
+  "name": "JC Diagnóstico Contábil",
+  "description": "Ferramenta de diagnóstico estratégico profundo e auditoria de demonstrações contábeis com IA, alinhada aos padrões JC Contabilidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
